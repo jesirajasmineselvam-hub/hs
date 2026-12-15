@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html>
+     <head>
+          <title>The Peacock</title>
+     </head>
+     <body>
+          <p1><br> The peacock is a beautiful and colourful bird. It is know for its bright blue neck and long, colourful feathers. THe male peacock has a beautiful fan-shaped tail with eye-like patterns.</br><br>It dances 

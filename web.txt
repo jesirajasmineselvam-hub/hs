@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <title>The peacock></title>
+    </head>
+    <body>
+         <img src="scr\img\MIT.png"></img>
+    <body>
+</html>0000
